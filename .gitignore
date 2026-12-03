@@ -3,7 +3,6 @@ __pycache__/
 .venv/
 venv/
 outputs/
-PetImages/
 corrupt_images_backup/
 saved_models/
 *.keras

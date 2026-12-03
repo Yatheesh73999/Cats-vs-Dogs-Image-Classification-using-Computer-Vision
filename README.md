@@ -15,7 +15,14 @@ An image-classification project that trains a convolutional neural network (CNN)
 
 ## Dataset
 
-The image dataset is not included in this repository. It is large and should be obtained from a source whose terms permit your intended use. Place the extracted images in this structure:
+This repository includes a curated sample of **600 verified JPEG images per class** (600 cats and 600 dogs), stored with Git LFS. It does not include the full source dataset. Install Git LFS before cloning to retrieve the sample:
+
+```powershell
+git lfs install
+git clone https://github.com/Yatheesh73999/Cats-vs-Dogs-Image-Classification-using-Computer-Vision.git
+```
+
+If you already cloned the repository without Git LFS, run `git lfs pull` from the repository directory. The images use this structure:
 
 ```text
 PetImages/
@@ -28,6 +35,8 @@ The loader assigns labels from the folder names. The cleaning script can check t
 ```powershell
 python clean_dataset.py
 ```
+
+The images originate from the [Microsoft Kaggle Cats and Dogs download](https://www.microsoft.com/en-us/download/details.aspx?id=54765). The repository owner has confirmed permission to redistribute this selected sample. Review the source terms before reuse.
 
 ## Setup
 
